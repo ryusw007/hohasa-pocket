@@ -42,6 +42,7 @@
     min-height:86px; text-align:center; text-decoration:none; font-weight:800; font-size:17.5px;
     border-radius:14px; padding:12px 8px; color:#e9eaee; background:#20242e; border:1px solid #2c313d; word-break:keep-all; }
   .menu a .i{ font-size:27px; line-height:1; }
+  .menu a.food{ grid-column:1 / -1; flex-direction:row; gap:8px; }
   .menu a.board{ grid-column:1 / -1; flex-direction:row; gap:8px; background:#1d2a3a; border-color:#2f4a6b; color:#cfe6ff; }
   .menu a.main{ background:var(--accent); border-color:var(--accent); color:#fff; grid-column:1 / -1; font-size:19px; }
   .menu a:active{ transform:scale(.97); }
@@ -95,6 +96,7 @@
       + '<a href="sibo.html"><span class="i">🏛</span>서울시보</a>'
       + '<a href="hohasa-web-dashboard.html"><span class="i">📊</span>참여 대시보드</a>'
       + '<a href="ai.html"><span class="i">🤖</span>AI 챗봇</a>'
+      + '<a class="food" href="food.html"><span class="i">🍜</span>호하사 맛집지도</a>'
       + '<a class="board" href="board/"><span class="i">🔒</span>회원 전용 게시판</a>'
       + '</div></div></div>';
 
