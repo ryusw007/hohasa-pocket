@@ -1,34 +1,29 @@
 {
-  "date": "2026-12-05",
-  "updated": "2026-12-05T00:37:56Z",
+  "date": "2026-12-06",
+  "updated": "2026-12-06T09:29:38Z",
   "sections": [
     {
       "name": "🏨 숙박업",
       "items": [
         {
-          "title": "호스텔업, 다들 하려고 하는데 괜찮을까요?",
+          "title": "화성서해마루 유스호스텔, 가족 참여형 안전체험 프로그램 안전능력 Level Up",
+          "source": "시사통신",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9adWpmcDI0TVlBS3pqVmRDMV93LXhFY1otT2VMVEtfb2ZZOHJaaGZPdC1sTlZJNGJWQmJXS19Uc2hIbldDRVdMMEh5My1Mckp4RV82ZmJIUWdURmlPVW15NDBYaGlwVk1FNy0w0gFrQVVfeXFMT1p1amZwMjRNWUFLempWZEMxX3cteEVjWi1PZUxUS19vZlk4clpoZk90LWxOVkk0YlZCYldLX1RzaEhuV0NFV0wwSHkzLUxySnhFXzZmYkhRZ1RGaU9VbXk0MFhoaXBWTUU3LTA?oc=5"
+        },
+        {
+          "title": "세계여행하다 게스트하우스를 열었다",
           "source": "브런치",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TdjJkQ2g2cGd0TV84MmhRYWloM1VXRlhHcmV1OGdpOEdId2l1a2JLeEtSX2ZIcFZqamJoQWZ6Tm5QSEx6MWRBaF9Bb3E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OblRhNzNrU1QtMGx5cEduWnk3TzhjcV9lbHNLMnM4dlZJRGUtMWFteUpsMzF2U3ZiRWhRek1lSW1MUTlmdWVsLXE1ckk4SENY?oc=5"
         },
         {
-          "title": "[해임달] 정읍 게스트하우스 숙박 39일, 평가는 3년마다",
-          "source": "경남포스트",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OZTBwSkRKLXM3QnZIVUFSQmx4TC1Bc3RiYVl2QmFzMjFQX2dyWWhHd0VWdFFGaDBJY1hPNHNWVExzM05jWWNXcG1Oa0FwbnV0?oc=5"
+          "title": "`연 매출 6억` 노홍철, 캡슐 호텔 계획 밝혔다…\"큰 비용 필요해\" [마데핫리뷰]",
+          "source": "마이데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsejlucHpvWTBRd29ZWTRWUng3bXlLTmJaMnRyTV8zeU5VR2VBQXZlSk8xeXBSd2JiUW0ySE1Tem1weDJWRHFXTjdyN01weFJPZUxsTHFfTHVtNE5FdDRjR1BGYnlsZw?oc=5"
         },
         {
-          "title": "'연매출 6억 빵집' 노홍철, 숙박업 도전?..암 의심 진단 후 달라진 인생관",
-          "source": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFVhUlRRaUt5Wi16Q2JqcndJS044UGtFdm1ibzc5NExEeDhDbUxrN1VwSmg3N0NIOFhXeF9KdUFLZlhaV3FFZWVZNXZnVTNkTXBNMDFzTlUyT0VaZU5wLXBORFgwa01hMjRIS09rS3hiUkxjMzZFamdpRlhIbGFRNzh2Tm5NZGNUQUZkRW84QQ?oc=5"
-        },
-        {
-          "title": "노홍철, 빵집 이어 '캡슐 호텔' 사업 하나?…\"큰 비용에 망설여\"",
-          "source": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pOHo2ZmswVmVmZGxyQ21PUDE1OEgxeENETVNHSmZXV2hZUEd4dWg4TmJiLTVVYmVCV3VCb0pyVWk0UlJad201Q1dSS2MzWFB6dGtqRG5JczhmN1RjUmpHV9IBeEFVX3lxTE5YM1hwZ09QLU1qUC1Hd21fdDVPX3kzbFNUZTdfTTRmc3ZzaFBWU2p3Z2dSMWpKbTZnUEttQm9Gdm9SU0RhcTZDcXZGM3RRN1B4X0VPck9VUkpCRWJxcXFPTFJxclJqSzV4cC1TU0p6YVJ0Q2VkMU5GMg?oc=5"
-        },
-        {
-          "title": "‘연 매출 6억’ 노홍철, 다음 사업은 호텔?…”큰 비용 必” 현실 고민 [RE:뷰]",
-          "source": "TV리포트",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83UjFLTjhSRWZodTRRRjhFLS01ZU9XQnRydUJqd2htZXFURFBUNHY2NmZmZ3FvSDJSTlBBVW9LZ21BQlZiOTlmbzJBaDA4UWtSZ0d2T3pTNm1RaUlNNVZoMVg0Y9IBaEFVX3lxTE8td05EWVVkUHZhc21yTmVuVVNfSjBpbXIwS1VDUmo3dVY1Q0hIbGo0N0t0WlF3MmhPWnBPdzMtUy14NmFqZXQ3QlY1ZWJzMmlCTldUWG1RSFpNM3l6MjhwUTRoZWRWLTJ5?oc=5"
+          "title": "성북구 숙박시설서 15세 소녀 살해한 59세 남성…범행 동기·공범 의혹 파헤친다",
+          "source": "스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wYzRxd3RWZlhxQy14TEx3LVYxbGl0NVhBajhiWXVWdUI1MWxLQTI3T0ZNTGJ3NW95dG5WdXdXZS03WVRINkg0V2pPVUpUdkZ3aGpBXzdiQmhBTmJUaDlHMTI1M2o1TnhWVmEzYVZrZlVwTTQ?oc=5"
         }
       ]
     },
@@ -36,29 +31,29 @@
       "name": "✈️ 관광 동향",
       "items": [
         {
-          "title": "서울 찾는 외국인 관광객 증가…상권과 호텔 시장의 새 흐름",
-          "source": "한국공공정책신문",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43dWRielFMM29SMHpjUDVvRmlsRnE2eWs4SVFEbTkyOVlhc01leDdMTDVKWVVsRTdEWFNlTHVNV0tHbE0?oc=5"
+          "title": "명동 넘어 성수·망원···외국인 관광객 서울 소비 10조원 육박",
+          "source": "서울파이낸스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50dy1Kdml1anBDSWRETFdkcVpKYzBmQUlCcVJIVzNCSDhvOUhEWE5iZXlpejQtcUtxdWxVYnN3Vkk1M3Vnd3BhbV9hNFRmb0ZNbWNnMUhiSXF6Z25HVWx5QWpOQlZUZ0swZUE?oc=5"
         },
         {
-          "title": "외국인 관광객 역대 최대...약국·사우나에 지갑 '활짝'",
-          "source": "YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CMTh3U2xRbTNKbU1Ba0ltSGUwcjdvUWgzMlBKNFpwZENPcTRVYUR0QlhJdnViVjdENVFYdi1Rb09jRkE5Yk1Oa1lvRUR0dFZzTW8waVY0NERTeTZoTlE?oc=5"
+          "title": "외국인 관광객, 서울서 지갑 열기 쉬워진다…‘글로벌 결제 앱’ 구축",
+          "source": "헤럴드경제 미주판",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RM1E2NE5oaHliTEpIWDNseG1NRG9lT0FRdGVSdVVxRFpwNXBRbnItU0M2TFZrWHlqMDM1NGp5SzBpYVpFSXZJTTJCbjY0c0JUUnQxSWh3ekxBaHF5Zi1xUw?oc=5"
         },
         {
-          "title": "[양현교 칼럼] 외국인 관광객 2,000만 시대, 우리는 노 저을 준비가 되어 있는가",
-          "source": "https://www.celebinfluencernews.com/",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Nmt6RHNEeVpLTkVxcUgxeTg1QktSZXd6ZC13cGtERXlSemt6MS1zVE5uYzhUXy1yajFBRExacjhnNllySi04WHFGNW5feDhDZUZWcHhzbU8zVnJ5QmRhOWUxbEhXS1BFT2tpSEMyT0I1Vy1YTE9r?oc=5"
+          "title": "조용우 \"외국인 관광객 400만 시대…공공화장실 안내체계 개선 촉구\"",
+          "source": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rckVQUmRtal9JM1BoTm42eHJTYkxEdWxCNFJhcWFqemZXUmNJUEZ1b0lTbVNPVk1QYmxyNnJmZ19SV3hWbFg3Z0IzRGZ4bTFFQVU3YkIzcy1ZNG1nbVJfRjdhdEpnZFUxemc0TWVB?oc=5"
         },
         {
-          "title": "2026년 1~11월 베트남 방문 외국인 관광객 2,160만 명 기록…한국인 관광객 2위 차지",
-          "source": "VOV World",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObHNrb2FUUXYyMlFRVnF4VklEY2gyUk9FNWdCZXNqQThzX01FbkgyMFA2NENRM3BEWGg0cFJ5RXBxTmZrRnUyY1pIWl9iYlQtNkFHdHZUY0xfLTFwN29sYlk0QWd4b1ZyZXFqZHlSdW9wbG92dFF2ZlR5eUpKek1FZkl3YVN5QUdabHVhUkw3a3VIc3BZaG1BeE5iZmphQ3Q1Slo2NHZ6dFhUZ1JaSEdkdUpPanN0dHBEWTUtOG9RR3FKckh0ejAwT2Z3Nld1SjZYNlRMVFUtbTZib0Nj?oc=5"
+          "title": "외국인 관광객 늘면서 'K홍삼' 판매 'UP'…뿌리삼 시장 확대",
+          "source": "파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jeDlIcTNlUVB5RWZUYTlqY2pzeGEwM2xIZERfYU1ybURueUhHT3otNTJqclQ1OFEybndtM0dNSTdIMWtpTDYzQko5bHpiYlZ4cUg2Ul8xWGpPUW1QaUZIaVhsUHpsWDFSbXVYT21yWUt2M29h?oc=5"
         },
         {
-          "title": "어묵으로 외국인 관광객 사로잡아… 고래사어묵 해운대점 외국인 비중 50%",
-          "source": "부산일보",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2RnVud3FTVDNKUzhzcEhLQkxLU0xUdFlLdFh5QWZyRGQ2cTdZSkZzQjlSVzUzYW91VUNYcl9DWjlzV0VhelI3dk4tbHBZOU5vamdpbnRETUhXSFA3cmMxTzhnRWxzT1o2S0RYcTh3N0xrLXFX?oc=5"
+          "title": "면세점·백화점 대신 골목길로 직행… 서울 찾은 외국인들이 지갑 연 의외의 공간",
+          "source": "리포테라",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXFaOTI2cmNIMmlkYjBMN0VvS250ZFlhbWxYMjFGUDNtcWNZaWxOOFhhVExpS2xjNHJDVGhheDFHa3U0VFZPcENnR3JnOFRlRDI3OVVJUXl2OGxEZEk5QVhKV2RuR1FZOTFqOWl5UWVCbUdvRjFVbEJ3Wmt6RFZuUDB5Y3FVd244RWxtS2QwVERXTFVxcEZn0gGfAUFVX3lxTE4tWTNPTlNTNjg5Rm1qdnZlMnN6QlVwZjVtMWRMOUppMHByc2lYQ3Frb2lRSzJ5SFl2SEZvLWNOQUlKV1p3NV9EUHhDb1A1NjVydDFCbk9hclYzclpRRXRYX1JOSy1Uc3VlNWhPVjRkeWJGdFBnQUpRZmhIVW83SmdVdTIzYXMya1lkU1d1QXAwcmxBaWRuMmg2OGdLaUs1bw?oc=5"
         }
       ]
     },
@@ -66,29 +61,9 @@
       "name": "🏢 부동산·정책",
       "items": [
         {
-          "title": "프라보는 대부분의 정부 호텔을 팔고 싶어한다. 항구와 공항은 민간인에게 개방된다.",
-          "source": "VOI.ID",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yQURVZDc1WlA1cm9MeXhSXzk3SDNzY1RBRkdEV3BwcmRoRXY1dHFXWHUwRV9rd0dvX3NQZnlYRXdCWEctVUpz?oc=5"
-        },
-        {
-          "title": "2026년 호텔관리사 시험일정",
-          "source": "에듀인사이드",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzeGQzNUdtNFVkTHZublFSS3NSR00yNkwyMVgxZjlMQVdCMzExLXJMZUhXZ29qMjRudTgyTG1CSXlVRWo3dGN1VHJGSnI3eGNsM05oUERRYlRwZG1JZnI5MWliTmxfcTRU?oc=5"
-        },
-        {
-          "title": "가족 사업처럼 운영된 국영 호텔, 프라보워 대통령 민간 매각 추진",
-          "source": "IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQSzV4RHZMMWdOejVrVkpVbF9TRks1ek0zdEphbmJBYVVpeWI4VlYzc2RoWEhyWDBqNzFqMVZJTmlfTDktd3VSNmFFQmFQcWRsdGE2V2JTVTE4cVNYUHJnM0txeTMxLUJvYlp5YmZZOWZrR3dWMlZxRWppWVVoNkJYd1lDQS1UejZPVmg5RU9qOVMtWFFqamROMzRuTTdCZFJPQl9ET0tDSDFNUUt3S1Jld05qbFBMd1B5dzVkY2hsT29ZSjBiTTRPeHhFekt3TENXbGxudGo2VFBrYldadlliQ0V1eHYzRS15VFJFRXBYenZmUkVodUc4bkUxWGRVekREb0FXWmVnR2NQbG54aXVlT2J3SVJjcFVhQlBhb2JzZWh3QjJDTVpzcm9vd2wya3JwM2cxaWVackZySWtENXltTnpFRzlVUjNxRzJGSmZ5S054RVFWWnpUREMxdGVIMUJqVnpMX3VDaEZTaTRUMmV1WlFYMXNXRnJLanNabDlEWU8wS1cydld5Nm5pQ000alVKR2U0aDFzYldEYVE?oc=5"
-        },
-        {
-          "title": "아사아블로이, 美 맞춤형 청동 건축용품 기업 '록키 마운틴 하드웨어' 인수",
-          "source": "IT타임스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1weDJxZlZaaFF6V3NhcGxfempXem1CMU1GQV9YRzRSZTV1MEtDbVpVaUNnaEowT3VFdko4RXhXeTdhVWNwWFN5RmlRUVVaX005T09tUXh1M2RZa0RmMXVhWjBmS3NtSGFi?oc=5"
-        },
-        {
-          "title": "새만금, 첨단 푸드테크 육성·산업 연계형 관광개발 모색",
-          "source": "전북타임즈",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90YnlPUmxYcVA3d0daUDBEUjBYWWtYRVh2TnVqTnhmLXZoODFrZE8tOTljT0stYWowZXNKRHhHN0NaWkN2Vm5IVndsYmJhMVg0cTNxZDY3MGpBZjl2dDdiaHV3?oc=5"
+          "title": "한화 건설부문, '한화포레나 천안아산역' 오피스텔 용도변경 완료",
+          "source": "미래경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGQXUyV1Vpd3VTanBlM3Z4UVlZb0wzUTNZMGRGS0RWV3FlM3FVYVBzNlpGZVQ4b09Nbm42MTlSUXBYcmZoOGxVTmJQS2ktTUFaQ2pvYWdPYlJzbHFIY0NkbF9NNlJqWHN5ZVduWQ?oc=5"
         }
       ]
     }
