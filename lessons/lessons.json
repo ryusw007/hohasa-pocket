@@ -1,5 +1,12 @@
 [
   {
+    "id": "lesson97",
+    "title": "청소는 맡겨도 검수는 내가 한다",
+    "date": "2026-12-08",
+    "cover": "lessons/lesson97/00_cover.jpg",
+    "count": 6
+  },
+  {
     "id": "lesson96",
     "title": "맡길까, 빌릴까 (2부)",
     "date": "2026-12-07",
