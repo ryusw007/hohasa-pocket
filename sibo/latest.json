@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T12:01:26Z",
+  "updated": "2026-12-10T00:21:58Z",
   "source": "https://data.seoul.go.kr/dataList/OA-23063/S/1/datasetView.do",
   "note": "서울시보 목차에서 추출한 고시·공고. 분류는 제목 키워드 기준이라 누락·오분류 가능. 원문 확인 필수.",
   "issues": [
+    {
+      "no": "제4198호",
+      "date": "2026-12-10",
+      "pdf": "https://www.seoul.go.kr/func/seoulsibo/fileDownload.do?fileName=seoulsibo_20261209163324_30732.pdf",
+      "mb": 85,
+      "pages": 575,
+      "items": []
+    },
     {
       "no": "제4197호",
       "date": "2026-12-03",
@@ -57,14 +65,6 @@
       "pdf": "https://www.seoul.go.kr/func/seoulsibo/fileDownload.do?fileName=seoulsibo_20261105105636_97067.pdf",
       "mb": 62,
       "pages": 439,
-      "items": []
-    },
-    {
-      "no": "제4190호",
-      "date": "2026-10-30",
-      "pdf": "https://www.seoul.go.kr/func/seoulsibo/fileDownload.do?fileName=seoulsibo_20261029152629_68128.pdf",
-      "mb": 2,
-      "pages": 6,
       "items": []
     }
   ]
