@@ -1,29 +1,34 @@
 {
-  "date": "2026-12-09",
-  "updated": "2026-12-09T00:14:09Z",
+  "date": "2026-12-11",
+  "updated": "2026-12-10T22:00:14Z",
   "sections": [
     {
       "name": "🏨 숙박업",
       "items": [
         {
-          "title": "호스텔업, 다들 하려고 하는데 괜찮을까요?",
-          "source": "브런치",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TdjJkQ2g2cGd0TV84MmhRYWloM1VXRlhHcmV1OGdpOEdId2l1a2JLeEtSX2ZIcFZqamJoQWZ6Tm5QSEx6MWRBaF9Bb3E?oc=5"
+          "title": "시립하이서울유스호스텔, 한국소비자산업평가 2년 연속 우수기관 선정",
+          "source": "경상일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQZ18tbVRUWWhoamRtRVdBTDh1WkRSS0ZiMDIwZmQ4TzlkejRqNGdrcUZLWHo1RHFJQVJKNGliTzNYbnU1c0RzajFhR2oxNndyNURRSzNLRDB6RzAtNUxCRVBVQzBwUGJMUUNEYw?oc=5"
         },
         {
-          "title": "수원유스호스텔, 한부모가정 대상 ‘사랑더하기’ 캠프 마무리",
-          "source": "웹이코노미",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PSjlOQTFkdENNeWpaNjNuRlU1dXp4WFhVSDRNclh2djB3ZlVCYk9zLTh3MEM2Y3R4N21ZeDZWekZvNloyYnJhZGRZQXJQUXZmS1dEdFp2bmNfZmZhYXBtNldXTksxYzFiS1RSTHk3SXhmQQ?oc=5"
+          "title": "그랜드모먼트 유스호스텔, 산타원정대에 4000만 원 후원",
+          "source": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkgtanRPaklpd1FHb3BscGNwbjI5RHZsUExPVkIyd2VfajE2V3NtU2NDNFQ2eU13eFd0RHRQMDZXTVR6SDZIMlZGeDlRbVozMGhhNXgxR2lOTmJSQ3lHaU1IQUtpU0dCSDJfUm1ac1ZJSWI5SFBqNkNsQ1g1Q2QxUF8yZko0YkdpMXRqQndCV0Fkd3BaUjhfbA?oc=5"
         },
         {
-          "title": "예식홀 5개 운영한 유스호스텔 두고 행정처분 찬반 집회",
+          "title": "'에어비앤비 영업' 무허가 숙박업자, 징역형 집행유예",
           "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmMHphNXluNjU1dnNzYXlGNllCenh5QWN0anVrZVJUT2RiUjZQclBSeTNiOGo0NlVuUnhUZ2YwMkw3VnJHVm9rMnFlTlhYcGFGSGFuSlpRdllxU0RObXI2QdIBYEFVX3lxTFBmMHphNXluNjU1dnNzYXlGNllCenh5QWN0anVrZVJUT2RiUjZQclBSeTNiOGo0NlVuUnhUZ2YwMkw3VnJHVm9rMnFlTlhYcGFGSGFuSlpRdllxU0RObXI2QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45N0dQSWFiWl9Eay0ybS1MZ1ZnYkdNUVdmdXNPYXluTWd3NzdGQkhUNVlIaGp5Uk9YTEZDYlhSaTcyakJGa21iVjE4Rk9aUkFDS1gwQ0Fpb2V5NmvSAWBBVV95cUxOXzBkR2ZjcUFWOF9sRU95T0xmSG5mR0NjSFpJemRPUk9aMjBOanZGYUNvcmpOVDdGUmdtMnJLZ1JvdFlITEdVNjkyM3E1MXJTWmRxYWJibDRETXJ3X1c4X2E?oc=5"
         },
         {
-          "title": "입지 좋은 호텔·모텔도 위험할 수 있다…숙박시설 매물 고르는 법",
-          "source": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyaWF3U3ItRzN3bjdScXc5QVYyUFBleGZMWUYwbWw3Yl8tWlBPWlpaZ2VyTHJVa0JHR2diRlZyTzVVeDVfZFpiWF9TVWE3RHF2ZzZWVWliYkM4dw?oc=5"
+          "title": "에어비앤비로 4억대 무신고 숙박영업…60대 집유",
+          "source": "남도일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2YzdpR1dSYWlRX1lrbUlGNFpNeEUzQy1CTzdheHZpak5OblZmOUVSN2lvQnc2ZS11ZHpDUWlXVFFPTHJtZS12RFBOTlZ3SzBTcGFUa0I4MEpDUjM5NHpqVUtaeTNJSHVBUGY0UdIBcEFVX3lxTE44c0E0WjMxU2NfbzVXSExVSThhWDBsd1pkMXQzX0hnMW9ZUktuOURDZGJpVUFWQXh6WVY2TWhPbFByeVlZMUFNNEloSDJYUVljeFhZYkxBWkhYR0dfOWprTng4NUlxMUVqcHRYbEtha3g?oc=5"
+        },
+        {
+          "title": "[황인태 칼럼] 조규일 시장, 숙박업까지 직접 해야 하나",
+          "source": "경남미디어",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52Sld1LWYxd09HZ3FoWEpKVDF1TXZvaE5GNF9pX29uQVV0UHMyclVmTE9pUy1GaHNpUm5RdGRSTDNuZ2p0YXZ2UjZoOWpXVDQ0bjNXeGRVT0ZBdkNIdllTbGNHbGVlbmpFZmRj?oc=5"
         }
       ]
     },
@@ -31,29 +36,29 @@
       "name": "✈️ 관광 동향",
       "items": [
         {
-          "title": "외국인 택시 이동, 명동·홍대서 성수·광장시장으로 확산",
-          "source": "숙박매거진",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fellqRDVnUVpSQXFweWdvcEd2QmplWVJEeWV2ZVI2dHloLUJiS2dPSExCaVdVb2JvaGdsN0p2YUgwYVNvMVo0dVhkekNyRmRwWFpXSlRXbmwwaHRkRWdwNWpMTU5mZGt3NDdRVVhCa3E?oc=5"
+          "title": "서울달, 외국인 관광객이 반한 130m 위의 서울 [PS]",
+          "source": "스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yX2toRlpmd3UxNThDcDZGc0d1Y19Cc3dPUEJuNi1BLU1kX0J5dnhxTkFhVldlamFMalA2Y3BDQWZyVk1DZ096XzNZUlVFVllfUXBqQ2sxUVFsUDlNOTlRN1RKdXkxTmx0MG95dVZFWQ?oc=5"
         },
         {
-          "title": "서울 넘어 지역 곳곳 찾는다…외국인 관광객 이동 흐름 보니",
-          "source": "www.dt.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BZXBacG4xSjMtRVhHcVZpM3dWYlBnU2Y4VFNkeFBZTHhLak5UdmVXZ3RwdU5fM3QyR2QtaUFPNkxNWWhHSndPVkptTE84dw?oc=5"
+          "title": "[K-관광 특집] 외국인 관광객, 한국에서 18조 원 썼다… 지갑이 가장 많이 열린 곳은 '쇼핑'",
+          "source": "컨슈머뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGQlE3b1hPVTV2MnM5aWtqa3ljR19KNUo0NFA1VkRKVEx4bHZ6c3JOVDJXTVpPYmxoNHV2emt0R0RnS0xEdjNSYzlxSGJkVUN4aE92U2pRUTZzQkpPTXc?oc=5"
         },
         {
-          "title": "카카오모빌리티가 들여다본 외국인의 한국 여행…명동·홍대 넘어 성수·광장시장·부산으로",
-          "source": "이코노미사이언스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HLXZDYjBTS183NnNDMkI4NkpDcnIyRUM0eG1KZms4TV9IWkdDUy1tZEgtRzlUWmdDT1VxT2N0dnFTb3RWekdvdGpub0lGWnpfNnJoSTVZZUZNaVFoT3pMU3VCZjBISnc1WXVOQUx6aw?oc=5"
+          "title": "정부, 외국인 관광객 3000만명 목표 2028년으로 앞당긴다",
+          "source": "https://www.sisaworld.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaYk1qNU1MeUIxOXNEeDEzQjJZOV9FX3RzU2J2Y05WeGlhS2VIeHZrWjJnb0JTQ2JoT1QwMkp3d2s0bnJtek5EMW5OWnZkWTRFanp0blA0STZCMmN3OE03MUdLNzhXTEwyT3c?oc=5"
         },
         {
-          "title": "삼양식품, 명동 사옥서 불닭 연말 이벤트… 관광객 접점 확대",
-          "source": "Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUFERk5KVVVFREJsWHNlQW1iS0c3X1VRVEVnWFphSFBCcmVmTlFkX2x2OEdheUVmMkVEemVPT1JwSVpNZnYxcTlJSWZMZVZscXpsTm1yZkdBaHExWTVqenJGZEtNZVVOc0xvS3NnS3JVSnVLcW9iTS1RcXMzMlpTcHN0Q1ZIQdIBmgFBVV95cUxNOFNDbHNuQmpFOW1NVm9IVE9nXzNjUlk4cVZETWRxTk40VDVUQXZLdlZHdmZZRjN3ZWZDNjYtM0pKakc2WlVNRnlQSHZFenJRa2tGUGFDQk53OWlUckJLUDhWRi1wNlk4RjVNcjdQN19jQkFSR1dqUlVybHNnQU9YLWdMR3VMWWFybjNDd09kaENtX1NtNXdRZE9B?oc=5"
+          "title": "[K-쇼핑 특집] 외국인 관광객 장바구니 1위는 '과자'… 마트·편의점이 새 기념품 가게가 됐다",
+          "source": "컨슈머뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLVh2Y2dMdHFySEc3VWg3ajhfNmM5LThRWE9aX1Vwekx3VHBPQ0llcDlRaE9lWnczYU5hRmV5NmdUMERuS0FrSlp4S1BlVTBERXBQVXg3Rnoya2dkeGU4?oc=5"
         },
         {
-          "title": "[시론] 외국인 관광객 2000만명, 숫자보다 경험",
-          "source": "이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MdlVFWmpENHhmYUVoNWc1Q25fcGVTdVMzTDVhUEdYMjB6a1RmaDBzb0szcC1MUlNDTmdILVhNVlI5U0pPNUJweENCUGtwZmhiWjFtUA?oc=5"
+          "title": "‘서울달’ 탑승객 13만명…올해 절반이 외국인",
+          "source": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOcktfTXBwQlJudUhiZ1hzUFVsZl9fVlBYWE9jbjlCc2REMFhIc3FHd240alBCd3pra3Y2U0JXdTdsNkFGOC1kQzFZOG5hdW15REc2WmxBNmg4VEc0cmU2REtDRnI?oc=5"
         }
       ]
     },
@@ -61,29 +66,29 @@
       "name": "🏢 부동산·정책",
       "items": [
         {
-          "title": "호안그룹, 명동에 이색 호텔 ‘호헤’ 선보여… “새로운 비즈니스 모델 제시”",
-          "source": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kQWNXYzRBV0NkbjdLQkZzQ2UtUEtyU2ROaUhZd0d1dFoxY1ZlNzdzZEppODlWNFlYSDRlU3RVMEQ1bWpmbnJUZ2xJbHY5c05YakE4Q01n?oc=5"
+          "title": "효성중공업의 아픈 손가락 ‘효성회현빌딩(옛 AK타워)’, 서울 호텔 시장 호황 속 매각 추진",
+          "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42MnlWd2dPZ1pwTDh2UnEzZEZ0Q1pZdktFN3c3YkNqUjJrZmVKa1VWUkljMWYxcDF5aXlYV2ZVN2paZ1dMUTRTVzN1UjdCaEZsSFVCMTRSM29GOU0?oc=5"
         },
         {
-          "title": "“호텔이 브랜드 쇼룸 된다”…호안그룹, 명동 호헤 호텔 오픈",
-          "source": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tVFhBZ0hyU0E4aGx6cmhqVFE5YzdaOTNSdFlvV0J6ODliREJHbWVjRngzUWdCbnJxS0ZCaVg3c3pnWi02WEt6ZV9yNkl5Tk1TbEdVN2FR?oc=5"
+          "title": "[K-관광 특집] \"방한객 3천만, 2년 앞당긴다\"… 정부, 지방공항·교통·바가지 근절 '삼각 처방'",
+          "source": "컨슈머뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oZUR2UlpuVlZUMko4OEJYbzNGQXFmdEphaXZWTWhBVWFqNVpNb1VuTXZ2cGFpSkluUE5nVmFnRU9IeGVweFVWdk5yYjJiaG1GVWp4amdpNEJTdGFFUkVz?oc=5"
         },
         {
-          "title": "\"서울 몰린 외국인, 전국으로\"… 마이스로 지역관광 키운다",
-          "source": "이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0xXb1FNeTdkd3hCTVVaMXhLT2Q0OTBoR3FTUDNGOWtNbjRFUXhnZmdEeEpGQWNtUUxTdUtaMTJlWUxZZ09QOUl5UnJmNTVFeWFSZkpsanVzVllOMkRoWE1oZVZJR054RXk5cVM3NmZNZHdxNUtWMmFuS0VRSlhQag?oc=5"
+          "title": "[김동선의 뉴한화] 아워홈 지분 나눠 담는 한화…호텔 부담 덜어내나",
+          "source": "Daum",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aZmE3ZnJIdGJ0c1U1WHpnNnM5MExSbVVCd011Mkg5c3dzQ2lwRDc3LWxYUzdOT0VrOVlNNlEycEF2dGE4WVE?oc=5"
         },
         {
-          "title": "일본, 민박 규제 강화에 무인호텔도 ‘불똥’…직원 상주 의무에 비용 부담",
-          "source": "알파경제",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndUx2SzVGNjEzTUlpRmxEUzAwMldWY0Q4WFF4ekZheHZ1YXJzSEZ0UXZoaDhYTno3a285b1F1RFhKRE5XaTJtdlFaVUd3b3NIT0V1NU5FYXFoWmlsdzQxeFRPRV9reV9CV2ExTXdn?oc=5"
+          "title": "DL이앤씨, 여의도 글래드 호텔 2305억에 계열사 매각…재무 개선",
+          "source": "Daum",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Fa2xGT1R3N2g4RXFwMXJCUm5OSS14OTBtR2ZQS2NSTnVXUDFnZ0stVFF2b3BNcm1NYXc3amgweDk5SUpYc1E?oc=5"
         },
         {
-          "title": "제12차 국가관광전략회의 개최, ‘지역관광으로 완성하는 방한객 3000만 시대’ 전략 발표",
-          "source": "호텔앤레스토랑",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BQ3U5bzZ3VVBVMmdmOThlMUt3RW9idUFLelpSVmNsR0JZWjl1RzRZc1RBN0R5QjZ1cXcwNndvYzdzY0RzY0pST1QyWlQ3eTlpWWRlOGRkcmxIOXZsRVZvcmF1aWRjdWF4dzBFTTVjZ1ZIaGo2VGc?oc=5"
+          "title": "[공시] 오너 논란 이후 DL이앤씨, 여의도 글래드호텔 2305억원에 계열사로 넘긴다",
+          "source": "이슈밸리",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KdUV5TlV1dkVURUxwQVo3THl4N21xR1FqQk9QZTVWd2kxWU1BaE1RaE5QSEY5VFY0VmdHTWNSX0RMeWtuU1hCVXZLNXE5WGtuc2J5WXl5c1ZZSFhFOC1maEg4UmNTT2Vkc3V6a0Zn?oc=5"
         }
       ]
     }
