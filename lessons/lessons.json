@@ -1,5 +1,12 @@
 [
   {
+    "id": "lesson99",
+    "title": "겨울 온수, 찬물 나오기 전에",
+    "date": "2026-12-10",
+    "cover": "lessons/lesson99/00_cover.jpg",
+    "count": 6
+  },
+  {
     "id": "lesson98",
     "title": "좋은 매물은 기다려 주지 않는다",
     "date": "2026-12-09",
@@ -372,7 +379,7 @@
   },
   {
     "id": "lesson45",
-    "title": "리모델링 견적, '실당 얼마'로 묻지 마세요",
+    "title": "견적은 '실당' 말고 도면으로",
     "date": "2026-10-18",
     "cover": "lessons/lesson45/00_cover.jpg",
     "count": 6
