@@ -1,15 +1,10 @@
 {
-  "date": "2026-12-12",
-  "updated": "2026-12-12T11:45:29Z",
+  "date": "2026-12-13",
+  "updated": "2026-12-12T16:02:39Z",
   "sections": [
     {
       "name": "🏨 숙박업",
       "items": [
-        {
-          "title": "시립하이서울유스호스텔, 소비자 평가 2년 연속 ‘우수기관’… 글로벌 호스텔 경쟁력 입증",
-          "source": "뉴스와이어",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xLVR6eUpLa1dhd28tWHVuWXpCVE9GRk44OXZ1VHpqTXljaHpZSXd0N3l5MF9zX2pWWFVLVldIRUZkNGtSbldJdnZCYnFqWjVvbDhDckhyTTBibWdibTY4?oc=5"
-        },
         {
           "title": "도봉구, 서울아레나 개관 앞두고 공유숙박 활성화 추진…주민 300여 명 설명회 참석",
           "source": "잡포스트",
@@ -51,14 +46,14 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ia3kyekxCVVNCWWw3WmFHMGxhcGRNSEhkU0VLdlZYamtZVWtoajBZMjI3dUt4eHpVaG1lR3U0TWFzLUlnTzhKMmNWQQ?oc=5"
         },
         {
-          "title": "서울달 누적 탑승객 13만 명 돌파…외국인 관광객 비중 47.6%",
-          "source": "한국시민기자협회 뉴스포털1",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43MGItRVZpRTRQNzJ5ZHIzcUozYnV6d2hzbUV2TS1lcnhKdmw3aUlVUDdHZVFEUkM0WG9PTGtic3htWGN2YUJORUZIaWk5cTZIUkJQbEgzbDRjZEhMeDFpY1pHbWhCdHMzTzZseTV6Qmd3cVM50gF3QVVfeXFMT21weWRrT1NqbFVnN0YyZ2JPcHl5bkRtemFPZnh1SUFJc3lvUXEzcXJjVE9FUTFhN1N5TFpPUmswSTdyalR1SHduME0xc25hS1pLUGFySjRGTGtsbnhsVndENTZVV3Zoa1h5MjhxcWctNHBQNWJKYlk?oc=5"
-        },
-        {
           "title": "성형외과·피부과 찾는 외국인 관광객 200만 시대, 호텔에 성형외과 입점까지",
           "source": "한국미래일보",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaVWgzcWk5T21qNE9KcHFXd0dBcUxMdXU3OF9fb2VBc3Z5djJSVWI4eERRazFtd3VhalpHOEdNSHNiNzBpLXNXTDNhNjg5NW9DV2lVdXhYa3Fha1pQQmFGMTVuQXpyN0lURWVIRm1GeTVfdw?oc=5"
+        },
+        {
+          "title": "관광객 '최다' 행진 위해...세계에 '서울의 밤' 홍보",
+          "source": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hZnZ6aVlPUWpSc0hsaENQUnZIRUd1VXZSY0dyNy0yNnlERWdLUTdpTjZ3SklJOFFwb1Bra0c5bXNfc2l3anoxZi1KR3N1aW1VcW16bF8zb2pyR2gtZ3c?oc=5"
         }
       ]
     },
@@ -66,19 +61,9 @@
       "name": "🏢 부동산·정책",
       "items": [
         {
-          "title": "[서울시] 역세권 주택 2247세대 공급…문화·관광시설 확충 및 야간경제 활성화",
-          "source": "웹이코노미",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IWGZiNHNoTXRTYk16WlRMcGtCdF91X251Z3BWR1dkR2tqWUh4LWJGNEtUa0JWdVYzWTlpbGc5WUluTHlwZ3BnN3J4YWsxY3I1aVgta1RBVmZadnlrY0JSemV2UFVCWlRNdnB5MXBRS0xBZw?oc=5"
-        },
-        {
           "title": "[EU있는경제]호텔 부동산서 손 떼는 아코르…블랙스톤은 '베팅'",
           "source": "이데일리",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMC1hZVh1RG1fSUlsSDRSWHVFS0FpRWViRTZUYnBCZ1VDQXhIU2pham5EcmxKQmRmYUx3ZDdDNHNzU2VnMm5EcW9YNUhsekVuZ2h4OHB2TWNyemJfd0F3dEw0ZjJrbkRBNUxmSlptR0Y2WkZnd1BhcWVpV2Nobmw4VQ?oc=5"
-        },
-        {
-          "title": "신한서부티엔디리츠, 호텔 매각 차익으로 주당 약 330원 특별배당 예정… 2027년 3월경 지급",
-          "source": "파이낸스투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yR2dIT3g5RzVwOGhGQTNkc2V6Zk9NSEpkTUJENHQtOGVzZldLVmJKajNGdDhSbVV3WlZGTkI2QXFFT1VueUwxZWhxdDJYOC1xQ1hwVjY0d3VRQkhGTjAwTjdBbi1JZmg3Rm1zaw?oc=5"
         },
         {
           "title": "정연욱 의원 '낫다, 부산' 정책토론회…체류형 의료관광 해법 모색",
@@ -89,6 +74,11 @@
           "title": "[기획] 경북문화관광공사,계획은 쌓였는데 현장은 제자리…관광개발사업의 지연(중)",
           "source": "에너지경제신문",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDMEk0bGxNNVA2OTJYc3BDQWNDRVdybWpDcDJIcktjWGNiMEwxRWpGTkc3SWRpaG00ZzdrUTlrbExLQzg0dno1dDR0ZERtbGhxREVHSEFqUTVOeG8?oc=5"
+        },
+        {
+          "title": "충남도의회, 충남 관광의 새로운 성장지도 그린다",
+          "source": "문화매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iM0l4RWIxRTZjZXhrQ3pCXzFVOFpraWMzVTNOSV9NR1YzVUJIcXYyWWpQUDhUMmdGOEJhRUgzQ0s2eDRJVXZkWW9oQQ?oc=5"
         }
       ]
     }

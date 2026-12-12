@@ -1,5 +1,12 @@
 [
   {
+    "id": "lesson100",
+    "title": "자동화 말고 환대에 건다",
+    "date": "2026-12-11",
+    "cover": "lessons/lesson100/00_cover.jpg",
+    "count": 6
+  },
+  {
     "id": "lesson99",
     "title": "겨울 온수, 찬물 나오기 전에",
     "date": "2026-12-10",
