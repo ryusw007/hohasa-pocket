@@ -1,5 +1,12 @@
 [
   {
+    "id": "lesson103",
+    "title": "조식, 전날 밤에 차려 둔다",
+    "date": "2026-12-14",
+    "cover": "lessons/lesson103/00_cover.jpg",
+    "count": 6
+  },
+  {
     "id": "lesson102",
     "title": "결혼이민 직원, 청소 맡길 때",
     "date": "2026-12-13",
@@ -393,7 +400,7 @@
   },
   {
     "id": "lesson46",
-    "title": "옥상 증축 건물, 호스텔 해도 될까?",
+    "title": "옥상 증축, 계약 전에 본다",
     "date": "2026-10-19",
     "cover": "lessons/lesson46/00_cover.jpg",
     "count": 6
