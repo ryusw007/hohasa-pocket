@@ -1,5 +1,12 @@
 [
   {
+    "id": "lesson105",
+    "title": "AI로 시안 뽑아 직접 꾸몄다",
+    "date": "2026-12-16",
+    "cover": "lessons/lesson105/00_cover.jpg",
+    "count": 6
+  },
+  {
     "id": "lesson104",
     "title": "빈 숙소, 물은 몰래 샌다",
     "date": "2026-12-15",
