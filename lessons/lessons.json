@@ -1,5 +1,12 @@
 [
   {
+    "id": "lesson106",
+    "title": "도시가스, 걷어내기 전에",
+    "date": "2026-12-17",
+    "cover": "lessons/lesson106/00_cover.jpg",
+    "count": 6
+  },
+  {
     "id": "lesson105",
     "title": "AI로 시안 뽑아 직접 꾸몄다",
     "date": "2026-12-16",
@@ -407,7 +414,7 @@
   },
   {
     "id": "lesson47",
-    "title": "완강기와 다인실, 구청·소방서에 먼저 묻는다",
+    "title": "완강기·다인실, 먼저 묻는다",
     "date": "2026-10-20",
     "cover": "lessons/lesson47/00_cover.jpg",
     "count": 6
