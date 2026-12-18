@@ -44,6 +44,19 @@
   .dots{ display:flex; gap:7px; flex-wrap:wrap; justify-content:center; } .dots i{ width:7px; height:7px; border-radius:50%; background:#4a4d55; }
   .dots i.on{ background:var(--accent); width:20px; border-radius:4px; }
   .count{ font-size:12px; color:#9a9da4; font-weight:600; }
+  /* ---- 연관 강의툰 (2026-12-18) ---- */
+  .relbtn{ pointer-events:auto; background:var(--accent); color:#fff; border:none; border-radius:999px; padding:7px 14px;
+    font-weight:800; font-size:13px; font-family:inherit; cursor:pointer; display:none; box-shadow:0 6px 18px rgba(0,0,0,.4); }
+  .sheet{ position:fixed; left:0; right:0; bottom:0; z-index:50; background:#141821; border-radius:18px 18px 0 0;
+    padding:14px 16px calc(env(safe-area-inset-bottom) + 18px); transform:translateY(105%); transition:transform .28s; max-height:72vh; overflow:auto; }
+  .sheet.on{ transform:none; }
+  .sheet h3{ margin:4px 0 4px; font-size:16px; } .sheet .tags{ display:flex; gap:6px; flex-wrap:wrap; margin:6px 0 10px; }
+  .sheet .tags a{ font-size:12px; color:#8fd1b2; background:#1d2a24; border-radius:8px; padding:3px 8px; text-decoration:none; }
+  .sheet .it{ display:flex; gap:10px; align-items:center; text-decoration:none; color:#e9eaee; background:#1b1f29; border-radius:12px; padding:8px; margin-top:8px; }
+  .sheet .it img{ width:52px; height:65px; object-fit:cover; border-radius:6px; }
+  .sheet .it .n{ color:var(--accent); font-size:11.5px; font-weight:800; } .sheet .it .t{ font-weight:800; font-size:14px; line-height:1.35; }
+  .sheet .cl{ position:absolute; right:14px; top:10px; background:none; border:none; color:#9a9da4; font-size:22px; cursor:pointer; }
+  .dim{ position:fixed; inset:0; z-index:45; background:#0008; display:none; } .dim.on{ display:block; }
 </style>
 </head>
 <body>
@@ -58,7 +71,8 @@
   <button class="nav prev" id="prev">‹</button>
   <button class="nav next" id="next">›</button>
   <div class="zone left" id="zl"></div><div class="zone right" id="zr"></div>
-  <div class="footer"><div class="dots" id="dots"></div><div class="count" id="count"></div></div>
+  <div class="footer"><button class="relbtn" id="relbtn">🔗 연관 강의툰 보기</button><div class="dots" id="dots"></div><div class="count" id="count"></div></div>
+<div class="dim" id="dim"></div><div class="sheet" id="sheet"></div>
 <script>
   let PAGES = [], cur = 0, busy = false, BASE = 'lessons/';
   const book=document.getElementById('book'), base=document.getElementById('base'),
@@ -121,6 +135,24 @@
   let sx=0,sy=0; addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;},{passive:true});
   addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
     if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))turn(dx<0?1:-1);},{passive:true});
+
+  // ---- 연관 강의툰: 마지막 장에서 버튼이 나타나고, 누르면 같은 주제 회차 목록 ----
+  (async function(){
+    const id=new URLSearchParams(location.search).get('id'); if(!id) return;
+    let IDX=null, L=[]; try{ [IDX,L]=await Promise.all([fetch('lessons/lesson_index.json?t='+Date.now()).then(r=>r.json()), fetch('lessons/lessons.json').then(r=>r.json())]); }catch(_){ return; }
+    const v=IDX&&IDX.items&&IDX.items[id]; if(!v||!(v.rel||[]).length) return;
+    const by=Object.fromEntries(L.map(x=>[x.id,x])); const e=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const sheet=document.getElementById('sheet'), dim=document.getElementById('dim'), btn=document.getElementById('relbtn');
+    sheet.innerHTML='<button class="cl" id="cl">×</button><h3>🔗 함께 보면 좋은 강의툰</h3>'
+      +'<div class="tags">'+(v.cats||[]).map(c=>'<a href="lessons.html?cat='+encodeURIComponent(c)+'">'+e(c)+'</a>').join('')
+      +(v.kw||[]).slice(0,5).map(k=>'<a href="lessons.html?q='+encodeURIComponent(k)+'">#'+e(k)+'</a>').join('')+'</div>'
+      +v.rel.filter(r=>by[r]&&IDX.items[r]).map(r=>'<a class="it" href="lesson_viewer.html?id='+encodeURIComponent(r)+'"><img src="'+e(by[r].cover)+'" alt="">'
+        +'<div><div class="n">'+IDX.items[r].n+'화</div><div class="t">'+e(IDX.items[r].title)+'</div></div></a>').join('');
+    const open=o=>{ sheet.classList.toggle('on',o); dim.classList.toggle('on',o); };
+    btn.onclick=()=>open(true); dim.onclick=()=>open(false); document.getElementById('cl').onclick=()=>open(false);
+    const chk=()=>{ btn.style.display=(PAGES.length && cur>=PAGES.length-1)?'inline-block':'none'; };
+    setInterval(chk,400);
+  })();
   if('serviceWorker' in navigator){ addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{})); }
 </script>
 <!-- hohasa-analytics --><script>window.goatcounter={path:function(){var p=location.pathname.replace(/\/index\.html$/,'/').replace(/\/$/,'')||'/';return p+location.search}};</script><script data-goatcounter="https://ryusw007.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- /hohasa-analytics --></body>

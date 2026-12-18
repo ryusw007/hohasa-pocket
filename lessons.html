@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="호하사 강의툰">
 <meta property="og:title" content="호하사 강의툰">
-<meta property="og:description" content="호스텔·부동산 사업 강의를 웹툰북처럼 모아보는 교육 아카이브">
+<meta property="og:description" content="100편 넘는 호스텔·부동산 실전 강의를 키워드와 질문으로 검색하세요">
 <meta property="og:image" content="https://ryusw007.github.io/hohasa-pocket/og2.png">
 <meta property="og:url" content="https://ryusw007.github.io/hohasa-pocket/lessons.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -45,6 +45,32 @@
     display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; word-break:keep-all; }
   .ep .d{ margin-top:4px; color:#8b8e96; font-size:12px; font-weight:700; }
   .ep .d b{ color:var(--accent); font-weight:700; }
+  /* ---- 검색 (2026-12-18, 100화 기념) ---- */
+  .search{ margin-top:18px; position:relative; }
+  .search input{ width:100%; background:var(--card); border:1.5px solid #2c313d; color:#e9eaee; border-radius:14px;
+    padding:13px 44px 13px 14px; font-size:16px; font-family:inherit; outline:none; }
+  .search input:focus{ border-color:var(--accent); }
+  .search .x{ position:absolute; right:10px; top:50%; transform:translateY(-50%); background:none; border:none; color:#8b8e96;
+    font-size:20px; cursor:pointer; display:none; }
+  .ex{ display:flex; gap:6px; flex-wrap:wrap; margin-top:10px; }
+  .ex button, .cats button{ background:var(--card); color:#c9ccd3; border:1px solid #2c313d; border-radius:999px; padding:6px 11px;
+    font-size:12.5px; font-weight:700; cursor:pointer; font-family:inherit; white-space:nowrap; }
+  .ex button{ color:#9fd9bd; }
+  .cats{ display:flex; gap:6px; overflow-x:auto; margin-top:12px; padding-bottom:4px; scrollbar-width:none; }
+  .cats::-webkit-scrollbar{ display:none; }
+  .cats button.on{ background:var(--accent); border-color:var(--accent); color:#fff; }
+  .res{ margin-top:12px; display:none; }
+  .r{ display:flex; gap:12px; background:var(--card); border-radius:14px; padding:10px; margin-top:8px; text-decoration:none; color:#e9eaee; }
+  .r img{ width:72px; height:90px; object-fit:cover; border-radius:8px; flex:0 0 auto; background:#0b0e14; }
+  .r .b{ min-width:0; }
+  .r .n{ color:var(--accent); font-size:12px; font-weight:800; }
+  .r .tt{ font-weight:800; font-size:15px; line-height:1.35; margin-top:2px; word-break:keep-all; }
+  .r .sn{ color:#aeb1b8; font-size:12.5px; line-height:1.5; margin-top:4px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .r .sn mark{ background:none; color:#ffd27a; font-weight:800; }
+  .r .tg{ margin-top:5px; display:flex; gap:4px; flex-wrap:wrap; }
+  .r .tg span{ font-size:11px; color:#8fd1b2; background:#1d2a24; border-radius:6px; padding:1px 6px; }
+  .r .rl{ margin-top:5px; font-size:11.5px; color:#8b8e96; }
+  .hint{ color:#8b8e96; font-size:12.5px; margin-top:10px; line-height:1.6; }
   .empty{ margin-top:40px; color:#9a9da4; text-align:center; padding:20px; }
   .foot{ margin-top:40px; text-align:center; color:#6b6e76; font-size:12px; }
 </style>
@@ -55,7 +81,11 @@
       <div class="brand"><span class="dot"></span><span>호하사 강의툰</span></div>
       <a class="home" href="index.html">🏠 다이제스트</a>
     </div>
-    <div class="lead">호스텔·부동산 사업의 실전 강의를 카드 교본으로 정리했습니다.<br>웹툰처럼 넘겨보며 필요할 때 다시 꺼내보세요.</div>
+    <div class="lead">🎉 강의툰 100화 돌파! 호스텔·부동산 실전 강의를 카드 교본으로 정리했습니다.<br>궁금한 키워드나 질문을 넣으면 해당 회차로 바로 찾아 드려요.</div>
+    <div class="search"><input id="q" type="search" placeholder="키워드나 질문으로 찾기 (예: 스프링클러 면제, 법인으로 숙소 사면?)" autocomplete="off"><button class="x" id="qx">×</button></div>
+    <div class="ex" id="ex"></div>
+    <div class="cats" id="cats"></div>
+    <div class="res" id="res"></div>
     <div class="total" id="total"></div>
     <div class="grid" id="grid"><div class="empty">불러오는 중…</div></div>
     <div class="foot">Hostel Up People · 강의툰 아카이브</div>
@@ -77,6 +107,72 @@
       + '<div class="d">'+(it.date||'').slice(5).replace('-','.')+' · <b>'+(it.count||0)+'p</b>'
       + (it.date===newest ? '<span class="new">NEW</span>' : '') + '</div>'
       + '</a>').join('');
+  })();
+
+  // ---- 강의툰 검색 (lessons/lesson_index.json — 빌드 때 자동 생성) ----
+  (async function(){
+    let IDX=null; try{ IDX=await fetch('lessons/lesson_index.json?t='+Date.now()).then(r=>r.json()); }catch(_){ return; }
+    if(!IDX||!IDX.items) return;
+    const byId = Object.fromEntries(lessons.map(l=>[l.id,l]));
+    const items = Object.entries(IDX.items).filter(([id])=>byId[id]);
+    const q=document.getElementById('q'), qx=document.getElementById('qx'), res=document.getElementById('res'),
+          grid=document.getElementById('grid'), total=document.getElementById('total'), catsEl=document.getElementById('cats');
+    let curCat='';
+    const EXAMPLES=['스프링클러 면제','법인으로 숙소 사면 세금은?','용도변경 절차','권리금 매물','온수 보일러','손님 무단침입','비수기 가격','피클 AI 활용'];
+    document.getElementById('ex').innerHTML = EXAMPLES.map(e=>'<button data-q="'+esc(e)+'">🔎 '+esc(e)+'</button>').join('');
+    const cnt={}; items.forEach(([,v])=>(v.cats||[]).slice(0,2).forEach(c=>cnt[c]=(cnt[c]||0)+1));
+    catsEl.innerHTML = '<button data-c="" class="on">전체</button>' + IDX.cats.filter(c=>cnt[c.name]).map(c=>
+      '<button data-c="'+esc(c.name)+'">'+c.icon+' '+esc(c.name)+' '+cnt[c.name]+'</button>').join('');
+    const STOPW=new Set('어떻게 어떡해 방법 알려줘 알려주세요 궁금 궁금해요 있나요 하나요 해요 뭐 뭔가요 무엇 언제 어디 왜 좀 그리고 그럼 하면 되나요 되요 돼요 할까요 숙소 호스텔'.split(' '));
+    const ALIAS={'스프링쿨러':'스프링클러','에어비앤비':'플랫폼','부킹':'플랫폼','아고다':'플랫폼','세금':'세무','부가세':'부가가치세','돈':'매출','월세':'임대','건물주':'임대인','전세':'임대','gpt':'AI','챗gpt':'AI','인공지능':'AI','불':'화재','침입':'무단','도둑':'무단','청소':'청소','이불':'침구','샴푸':'어메니티'};
+    function toks(s){
+      return s.toLowerCase().replace(/[?!.,~·()\[\]"'“”]/g,' ').split(/\s+/).map(w=>w.replace(/(으로|에서|까지|부터|이랑|하고|이나|은|는|이|가|을|를|에|의|로|도|만|요|면)$/,''))
+        .filter(w=>w.length>=1 && !STOPW.has(w)).map(w=>ALIAS[w]||w).filter(w=>w.length>=2 || /^[a-z]+$/.test(w));
+    }
+    function score(v,ts){
+      let s=0; const hit=[]; const title=v.title.toLowerCase(), text=(v.text||'').toLowerCase(), kws=(v.kw||[]).map(k=>k.toLowerCase());
+      ts.forEach(t=>{ let h=0;
+        if(title.includes(t)){ s+=6; h=1; }
+        if(kws.some(k=>k.includes(t)||t.includes(k))){ s+=4; h=1; }
+        const c=text.split(t).length-1; if(c){ s+=2+Math.min(c,3); h=1; }
+        IDX.cats.forEach(cat=>{ if(cat.name.includes(t)||cat.syn.some(x=>x.toLowerCase()===t)){ if((v.cats||[]).includes(cat.name)) s+=1.5; } });
+        if(!h && t.length>=3){ const b=t.slice(0,2); if(title.includes(b)||text.includes(b)) s+=0.5; }
+        if(h) hit.push(t); });
+      return [s,hit];
+    }
+    function snippet(v,hit){
+      const segs=(v.text||'').split(' / '); let best=segs.find(g=>hit.some(t=>g.toLowerCase().includes(t)))||segs[0]||'';
+      let h=esc(best); hit.forEach(t=>{ h=h.replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),m=>'<mark>'+m+'</mark>'); }); return h;
+    }
+    function card(id,v,hit){
+      const l=byId[id]; const rel=(v.rel||[]).filter(r=>IDX.items[r]&&byId[r]).slice(0,2);
+      return '<a class="r" href="lesson_viewer.html?id='+encodeURIComponent(id)+'"><img src="'+esc(l.cover)+'" alt="" loading="lazy">'
+        +'<div class="b"><div class="n">'+v.n+'화 · '+(v.date||'').slice(5).replace('-','.')+'</div><div class="tt">'+esc(v.title)+'</div>'
+        +'<div class="sn">'+snippet(v,hit||[])+'</div>'
+        +'<div class="tg">'+(v.kw||[]).slice(0,5).map(k=>'<span>#'+esc(k)+'</span>').join('')+'</div>'
+        +(rel.length?'<div class="rl">🔗 함께 보기: '+rel.map(r=>esc(IDX.items[r].title)).join(' · ')+'</div>':'')+'</div></a>';
+    }
+    function run(){
+      const v=q.value.trim(); qx.style.display=v?'block':'none';
+      const ts=tok(v);
+      if(!ts.length && !curCat){ res.style.display='none'; grid.style.display=''; total.textContent='전체 '+lessons.length+'편'; return; }
+      let list=items.filter(([,x])=>!curCat||(x.cats||[]).slice(0,2).includes(curCat)).map(([id,x])=>{ const [s,h]=ts.length?score(x,ts):[1,[]]; return [s,id,x,h]; })
+        .filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||b[2].n-a[2].n);
+      grid.style.display='none'; res.style.display='block';
+      total.textContent=(ts.length?'“'+v+'” ':'')+(curCat?'['+curCat+'] ':'')+'검색 결과 '+list.length+'편';
+      res.innerHTML = list.length ? list.slice(0,40).map(a=>card(a[1],a[2],a[3])).join('')
+        : '<div class="hint">찾는 내용이 없어요. 더 짧은 단어(예: 소방, 법인, 권리금)로 검색해 보세요.</div>';
+    }
+    const tok=toks;
+    let tm; q.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(run,150); });
+    qx.onclick=()=>{ q.value=''; run(); q.focus(); };
+    document.getElementById('ex').addEventListener('click',e=>{ const b=e.target.closest('button'); if(b){ q.value=b.dataset.q; run(); } });
+    catsEl.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; curCat=b.dataset.c;
+      [...catsEl.children].forEach(x=>x.classList.toggle('on',x===b)); run(); });
+    const P=new URLSearchParams(location.search);
+    if(P.get('cat')){ curCat=P.get('cat'); [...catsEl.children].forEach(x=>x.classList.toggle('on',x.dataset.c===curCat)); }
+    if(P.get('q')) q.value=P.get('q');
+    if(curCat||q.value) run();
   })();
   if('serviceWorker' in navigator){ addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{})); }
 </script>
